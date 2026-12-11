@@ -1,0 +1,273 @@
+import { QuizQuestion } from '../types';
+
+export const QUIZ_QUESTIONS: QuizQuestion[] = [
+  // BAB 1: DARATAN DAN LAUTAN DI INDONESIA (10 SOAL)
+  {
+    id: 1,
+    chapter: 1,
+    categoryLabel: 'Bab 1 · Daratan & Lautan',
+    type: 'pengetahuan',
+    question: 'Indonesia disebut sebagai negara kepulauan karena ....',
+    options: [
+      'Memiliki banyak gunung',
+      'Memiliki banyak pulau',
+      'Memiliki banyak gedung',
+      'Memiliki banyak gurun',
+    ],
+    correctIndex: 1,
+    explanation: 'Indonesia memiliki belasan ribu pulau yang tersebar dari Sabang sampai Merauke sehingga disebut negara kepulauan.',
+  },
+  {
+    id: 2,
+    chapter: 1,
+    categoryLabel: 'Bab 1 · Daratan & Lautan',
+    type: 'pengetahuan',
+    question: 'Wilayah pertemuan antara daratan dan laut disebut ....',
+    options: ['Lembah', 'Selat', 'Pantai', 'Danau'],
+    correctIndex: 2,
+    explanation: 'Pantai adalah wilayah perbatasan atau pertemuan antara daratan dengan lautan.',
+  },
+  {
+    id: 3,
+    chapter: 1,
+    categoryLabel: 'Bab 1 · Daratan & Lautan',
+    type: 'pengetahuan',
+    question: 'Perairan sempit yang memisahkan dua pulau disebut ....',
+    options: ['Teluk', 'Selat', 'Samudra', 'Sungai'],
+    correctIndex: 1,
+    explanation: 'Selat adalah laut sempit yang berada di antara dua pulau, misalnya Selat Sunda antara Pulau Jawa dan Sumatra.',
+  },
+  {
+    id: 4,
+    chapter: 1,
+    categoryLabel: 'Bab 1 · Daratan & Lautan',
+    type: 'pemahaman',
+    question: 'Salah satu manfaat laut bagi masyarakat adalah ....',
+    options: [
+      'Tempat menanam padi',
+      'Tempat membangun gunung',
+      'Sumber mata pencaharian nelayan',
+      'Tempat menanam sayuran',
+    ],
+    correctIndex: 2,
+    explanation: 'Laut kaya akan ikan dan hasil laut lainnya sehingga menjadi sumber mata pencaharian utama para nelayan.',
+  },
+  {
+    id: 5,
+    chapter: 1,
+    categoryLabel: 'Bab 1 · Daratan & Lautan',
+    type: 'pengetahuan',
+    question: 'Wilayah daratan yang relatif datar dan berada pada ketinggian rendah disebut ....',
+    options: ['Dataran rendah', 'Pegunungan', 'Lembah', 'Gunung'],
+    correctIndex: 0,
+    explanation: 'Dataran rendah adalah wilayah daratan yang permukaannya relatif datar dan memiliki ketinggian rendah.',
+  },
+  {
+    id: 6,
+    chapter: 1,
+    categoryLabel: 'Bab 1 · Daratan & Lautan',
+    type: 'pengetahuan',
+    question: 'Secara geografis, Indonesia terletak di antara dua samudra, yaitu ....',
+    options: [
+      'Samudra Atlantik dan Samudra Arktik',
+      'Samudra Hindia dan Samudra Pasifik',
+      'Samudra Hindia dan Samudra Atlantik',
+      'Samudra Pasifik dan Samudra Selatan',
+    ],
+    correctIndex: 1,
+    explanation: 'Indonesia diapit oleh dua benua (Asia dan Australia) serta dua samudra (Samudra Hindia dan Samudra Pasifik).',
+  },
+  {
+    id: 7,
+    chapter: 1,
+    categoryLabel: 'Bab 1 · Daratan & Lautan',
+    type: 'pemahaman',
+    question: 'Perhatikan perbedaan antara danau dan teluk! Genangan air luas yang dikelilingi oleh daratan disebut ....',
+    options: ['Teluk', 'Danau', 'Selat', 'Samudra'],
+    correctIndex: 1,
+    explanation: 'Danau adalah genangan air yang luas dan seluruh sisinya dikelilingi daratan, sedangkan teluk adalah laut yang menjorok ke daratan.',
+  },
+  {
+    id: 8,
+    chapter: 1,
+    categoryLabel: 'Bab 1 · Daratan & Lautan',
+    type: 'cerita',
+    question:
+      'Keluarga Siti berlibur ke daerah sejuk yang berada di dataran tinggi dengan perkebunan teh yang luas. Daerah yang dikunjungi Siti termasuk bentuk ....',
+    options: ['Perairan asin', 'Dataran tinggi', 'Teluk', 'Pantai'],
+    correctIndex: 1,
+    explanation: 'Dataran tinggi memiliki udara yang sejuk dan sering dimanfaatkan untuk perkebunan teh, kopi, dan sayuran.',
+  },
+  {
+    id: 9,
+    chapter: 1,
+    categoryLabel: 'Bab 1 · Daratan & Lautan',
+    type: 'ilustrasi',
+    illustrationId: 'pantai_selat',
+    question:
+      'Perhatikan gambar ilustrasi kenampakan alam di atas! Bagian laut yang menjorok masuk ke arah daratan seperti huruf U ditunjukkan oleh kenampakan ....',
+    options: ['Teluk', 'Lembah', 'Gunung', 'Sungai'],
+    correctIndex: 0,
+    explanation: 'Teluk adalah bagian perairan laut yang menjorok ke arah daratan, sering dimanfaatkan sebagai pelabuhan yang tenang.',
+  },
+  {
+    id: 10,
+    chapter: 1,
+    categoryLabel: 'Bab 1 · Daratan & Lautan',
+    type: 'ilustrasi',
+    illustrationId: 'menjaga_laut',
+    question:
+      'Berdasarkan gambar ilustrasi pelestarian alam di atas, tindakan yang tepat untuk menjaga kebersihan pantai dan laut adalah ....',
+    options: [
+      'Membuang sampah plastik ke sungai agar terbawa arus',
+      'Mengambil terumbu karang untuk dijadikan hiasan rumah',
+      'Membuang sampah pada tempatnya dan menjaga terumbu karang',
+      'Menangkap ikan menggunakan bahan peledak',
+    ],
+    correctIndex: 2,
+    explanation: 'Menjaga terumbu karang dan tidak membuang sampah ke laut atau pantai membuat ekosistem laut tetap sehat.',
+  },
+
+  // BAB 2: EKOSISTEM DAN KOMPONENNYA (10 SOAL)
+  {
+    id: 11,
+    chapter: 2,
+    categoryLabel: 'Bab 2 · Ekosistem',
+    type: 'pengetahuan',
+    question: 'Hubungan timbal balik antara makhluk hidup dengan lingkungannya disebut ....',
+    options: ['Populasi', 'Ekosistem', 'Habitat', 'Komunitas'],
+    correctIndex: 1,
+    explanation: 'Ekosistem adalah interaksi atau hubungan timbal balik antara makhluk hidup (biotik) dan lingkungan tak hidup (abiotik).',
+  },
+  {
+    id: 12,
+    chapter: 2,
+    categoryLabel: 'Bab 2 · Ekosistem',
+    type: 'pengetahuan',
+    question: 'Berikut yang termasuk komponen biotik adalah ....',
+    options: ['Batu', 'Air', 'Rumput', 'Cahaya matahari'],
+    correctIndex: 2,
+    explanation: 'Komponen biotik adalah semua makhluk hidup. Rumput adalah tumbuhan hidup, sedangkan batu, air, dan cahaya matahari adalah abiotik.',
+  },
+  {
+    id: 13,
+    chapter: 2,
+    categoryLabel: 'Bab 2 · Ekosistem',
+    type: 'pengetahuan',
+    question: 'Berikut yang termasuk komponen abiotik adalah ....',
+    options: ['Kucing', 'Pohon', 'Burung', 'Tanah'],
+    correctIndex: 3,
+    explanation: 'Tanah merupakan benda tak hidup yang memengaruhi kehidupan makhluk hidup, sehingga termasuk komponen abiotik.',
+  },
+  {
+    id: 14,
+    chapter: 2,
+    categoryLabel: 'Bab 2 · Ekosistem',
+    type: 'pengetahuan',
+    question: 'Dalam rantai makanan, tumbuhan hijau berperan sebagai ....',
+    options: ['Produsen', 'Konsumen', 'Pengurai', 'Pemangsa'],
+    correctIndex: 0,
+    explanation: 'Tumbuhan hijau disebut produsen karena dapat menghasilkan makanannya sendiri dengan bantuan cahaya matahari.',
+  },
+  {
+    id: 15,
+    chapter: 2,
+    categoryLabel: 'Bab 2 · Ekosistem',
+    type: 'pemahaman',
+    question:
+      'Perhatikan rantai makanan berikut: Rumput → Belalang → Katak → Ular. Hewan yang memakan belalang adalah ....',
+    options: ['Ular', 'Katak', 'Rumput', 'Elang'],
+    correctIndex: 1,
+    explanation: 'Pada rantai makanan tersebut, tanda panah dari belalang mengarah ke katak, artinya belalang dimakan oleh katak.',
+  },
+  {
+    id: 16,
+    chapter: 2,
+    categoryLabel: 'Bab 2 · Ekosistem',
+    type: 'pemahaman',
+    question: 'Jamur dan bakteri dalam ekosistem berperan penting sebagai pengurai karena bertugas ....',
+    options: [
+      'Menghasilkan cahaya matahari bagi tumbuhan',
+      'Memangsa hewan karnivora besar',
+      'Menguraikan sisa makhluk hidup menjadi zat hara tanah',
+      'Menghentikan pertumbuhan tanaman padi',
+    ],
+    correctIndex: 2,
+    explanation: 'Pengurai (dekomposer) seperti jamur dan bakteri menguraikan sisa makhluk hidup yang mati menjadi nutrisi subur bagi tanah.',
+  },
+  {
+    id: 17,
+    chapter: 2,
+    categoryLabel: 'Bab 2 · Ekosistem',
+    type: 'cerita',
+    question:
+      'Di sebuah sawah dekat SDN 02 Sungai Kunyit, banyak ular diburu secara liar oleh manusia. Akibat yang mungkin terjadi pada ekosistem sawah tersebut adalah ....',
+    options: [
+      'Jumlah tikus menurun drastis',
+      'Jumlah tikus meningkat pesat dan merusak tanaman padi',
+      'Tanaman padi tumbuh semakin subur tanpa hama',
+      'Katak berubah menjadi produsen',
+    ],
+    correctIndex: 1,
+    explanation: 'Ular adalah pemangsa tikus. Jika ular berkurang karena diburu, populasi tikus akan meningkat dan dapat merusak padi.',
+  },
+  {
+    id: 18,
+    chapter: 2,
+    categoryLabel: 'Bab 2 · Ekosistem',
+    type: 'ilustrasi',
+    illustrationId: 'komponen_kolam',
+    question:
+      'Amati gambar ekosistem kolam di atas! Yang termasuk pasangan komponen abiotik pada gambar tersebut adalah ....',
+    options: [
+      'Ikan mas dan katak hijau',
+      'Bunga teratai dan capung',
+      'Air kolam, batu kali, dan cahaya matahari',
+      'Rumput tepi kolam dan ikan koi',
+    ],
+    correctIndex: 2,
+    explanation: 'Air, batu, dan cahaya matahari adalah benda tak hidup (komponen abiotik) yang mendukung kehidupan ikan dan tumbuhan kolam.',
+  },
+  {
+    id: 19,
+    chapter: 2,
+    categoryLabel: 'Bab 2 · Ekosistem',
+    type: 'ilustrasi',
+    illustrationId: 'rantai_makanan_sawah',
+    question:
+      'Perhatikan ilustrasi rantai makanan di atas! Jika rumput → belalang → katak → ular → elang, maka peran belalang adalah ....',
+    options: [
+      'Produsen',
+      'Konsumen tingkat I',
+      'Konsumen tingkat II',
+      'Konsumen puncak',
+    ],
+    correctIndex: 1,
+    explanation: 'Belalang memakan rumput (produsen) secara langsung, sehingga belalang menempati posisi Konsumen Tingkat I.',
+  },
+  {
+    id: 20,
+    chapter: 2,
+    categoryLabel: 'Bab 2 · Ekosistem',
+    type: 'cerita',
+    question:
+      'Bima dan teman-teman kelas V menanam bibit pohon mangga di halaman sekolah serta membersihkan selokan agar air mengalir lancar. Sikap Bima menunjukkan upaya ....',
+    options: [
+      'Merusak habitat serangga',
+      'Menjaga keseimbangan ekosistem',
+      'Memutus rantai makanan',
+      'Mengurangi komponen biotik',
+    ],
+    correctIndex: 1,
+    explanation: 'Menanam pohon dan menjaga kebersihan air merupakan tindakan nyata menjaga keseimbangan ekosistem lingkungan.',
+  },
+];
+
+export function shuffleQuestions(questions: QuizQuestion[]): QuizQuestion[] {
+  const copy = [...questions];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
