@@ -4,6 +4,8 @@ const CONFIG_STORAGE_KEY = 'lari_cerdas_ipas_teacher_config_v1';
 const LOCAL_HISTORY_KEY = 'lari_cerdas_ipas_local_history_v1';
 
 export const DEFAULT_TEACHER_PIN = '2026';
+export const DEFAULT_WEB_APP_URL =
+  'https://script.google.com/macros/s/AKfycbyvrK1f2gu-hyu28guMME7xJr_KfEJIIz9hwKpID3DzkymsEeWIdtX23SpDqRiyQS2l/exec';
 
 export function getPredikat(nilai: number): string {
   if (nilai >= 90) return 'Sangat Baik';
@@ -35,8 +37,9 @@ export function loadTeacherConfig(): TeacherConfig {
     const raw = localStorage.getItem(CONFIG_STORAGE_KEY);
     if (raw) {
       const parsed = JSON.parse(raw);
+      const storedUrl = typeof parsed.webAppUrl === 'string' ? parsed.webAppUrl.trim() : '';
       return {
-        webAppUrl: typeof parsed.webAppUrl === 'string' ? parsed.webAppUrl.trim() : '',
+        webAppUrl: storedUrl || DEFAULT_WEB_APP_URL,
         teacherPin:
           typeof parsed.teacherPin === 'string' && parsed.teacherPin.trim().length >= 4
             ? parsed.teacherPin.trim()
@@ -47,7 +50,7 @@ export function loadTeacherConfig(): TeacherConfig {
     // ignore storage errors
   }
   return {
-    webAppUrl: '',
+    webAppUrl: DEFAULT_WEB_APP_URL,
     teacherPin: DEFAULT_TEACHER_PIN,
   };
 }
@@ -57,7 +60,7 @@ export function saveTeacherConfig(config: TeacherConfig): void {
     localStorage.setItem(
       CONFIG_STORAGE_KEY,
       JSON.stringify({
-        webAppUrl: config.webAppUrl.trim(),
+        webAppUrl: config.webAppUrl.trim() || DEFAULT_WEB_APP_URL,
         teacherPin: config.teacherPin.trim() || DEFAULT_TEACHER_PIN,
       })
     );

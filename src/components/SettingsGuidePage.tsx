@@ -4,6 +4,8 @@ import { GOOGLE_APPS_SCRIPT_CODE } from '../data/appsScriptCode';
 import { SCHOOL_IDENTITY } from '../data/materials';
 import { RaceResult, TeacherConfig } from '../types';
 import {
+  DEFAULT_TEACHER_PIN,
+  DEFAULT_WEB_APP_URL,
   formatTanggalIndonesia,
   submitScoreToGoogleSheets,
 } from '../utils/sheets';
@@ -17,8 +19,8 @@ export const SettingsGuidePage: React.FC<SettingsGuidePageProps> = ({
   config,
   onSaveConfig,
 }) => {
-  const [webAppUrl, setWebAppUrl] = useState(config.webAppUrl);
-  const [teacherPin, setTeacherPin] = useState(config.teacherPin);
+  const [webAppUrl, setWebAppUrl] = useState(config.webAppUrl || DEFAULT_WEB_APP_URL);
+  const [teacherPin, setTeacherPin] = useState(config.teacherPin || DEFAULT_TEACHER_PIN);
   const [saveMessage, setSaveMessage] = useState('');
   const [copied, setCopied] = useState(false);
 
@@ -27,8 +29,10 @@ export const SettingsGuidePage: React.FC<SettingsGuidePageProps> = ({
 
   const handleSave = (e: React.FormEvent) => {
     e.preventDefault();
-    const cleanedUrl = webAppUrl.trim();
-    const cleanedPin = teacherPin.trim() || '2026';
+    const cleanedUrl = webAppUrl.trim() || DEFAULT_WEB_APP_URL;
+    const cleanedPin = teacherPin.trim() || DEFAULT_TEACHER_PIN;
+    setWebAppUrl(cleanedUrl);
+    setTeacherPin(cleanedPin);
     onSaveConfig({
       webAppUrl: cleanedUrl,
       teacherPin: cleanedPin,
